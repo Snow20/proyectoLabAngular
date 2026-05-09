@@ -1,0 +1,399 @@
+
+import
+
+:root
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+    transition: all 0.3s ease;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/*html{
+    width: 1440px;
+    height: 2878px;
+}*/
+body {
+    background-color: #faf8ff;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+}
+
+/*   */
+header {
+    background-image: linear-gradient(135deg, #000f22 0%, #0a2540 100%);
+}
+
+header div[role="banner"] {
+    align-items: center;
+    gap: 20px;
+    padding: 24px 48px;
+
+}
+
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    padding: 24px 48px;
+    background: rgba(250, 248, 255, 0.8);
+    box-shadow: 0px 20px 40px rgba(10, 37, 64, 0.04);
+    backdrop-filter: blur(10px);
+    min-width: 100vw;
+}
+
+header nav ul {
+    display: none;
+}
+
+header nav ul li {
+    padding: 8px 24px;
+    width: 100px;
+    min-width: fit-content;
+    text-align: center;
+}
+
+header nav a {
+    text-decoration: none;
+}
+
+header nav ul a {
+    text-decoration: inderline transparent;
+    color: #43474D;
+    transition: all 0.3s;
+    text-underline-offset: 8px;
+    text-decoration-thickness: 2px;
+
+}
+
+header nav ul a:hover {
+    color: #000f22;
+    text-decoration-color: #00677e;
+    font-weight: bold;
+}
+
+.posicion-fija {
+    position: fixed;
+}
+
+.contenedor-flex {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+
+.contenedor-flex>div {
+    flex: 1;
+}
+
+.ocultar-mobil {
+    display: none !important;
+}
+
+header .logotipo-header {
+    max-width: 165px;
+}
+
+header .key-visual {
+    max-width: 693px;
+}
+
+/* header */
+h1 {
+    color: #ffffff;
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 36px;
+    font-weight: bold;
+
+}
+
+h2.sub-rayado::after {
+    content: '';
+    width: 96px;
+    height: 4px;
+    display: block;
+    background: #00677E;
+    margin-top: 16px;
+}
+
+
+
+
+/*main*/
+/*section1*/
+/*even para pares*/
+section {
+    padding: 128px 48px;
+}
+
+main>section:nth-of-type(even) {
+    background: #f2f3ff;
+}
+
+/*odd para impares*/
+main>section:nth-of-type(odd) {
+    background: transparent;
+}
+
+/*main > section:last-of-type{
+    background: black;
+}*/
+
+/*section2*/
+#excelencia h2 {
+    margin-bottom: 80px;
+}
+
+#excelencia {
+    padding: 48px;
+}
+
+
+
+#excelencia div ul {
+    color: #00677e;
+   /* list-style-image: url(../images/icono-check.png);*/
+}
+
+
+
+/*footer*/
+footer {
+    background-color: #9b9ea5;
+    padding: 80PX 48px;
+    gap: 20px;
+
+}
+
+#footer div.contenedor-grid {
+    display: grid;
+    grid-template-rows: repeat(3, 1fr [col-start]);
+    grid-template-columns: 1fr;
+}
+
+footer p,
+footer ul a {
+    line-height: 26px;
+    letter-spacing: 1.6px;
+    text-transform: uppercase;
+    color: rgba(67, 71, 77, 0.7);
+    text-decoration: none;
+}
+
+
+/*formularios*/
+input[type=email] {
+    padding: 13px 16px 14px;
+    width: 140px;
+}
+
+::placeholder {
+    font-weight: 400;
+    font-size: 14px;
+}
+
+.formulario-footer {
+    display: flex;
+}
+
+
+h3 {
+    Z-index: 1;
+}
+
+/*clases auxiliares*/
+
+.img-responsive,
+.video-responsive {
+    width: 100%;
+    height: auto;
+}
+
+
+
+.play {
+    position: relative;
+    z-index: 0;
+}
+
+.play img {
+    position: absolute;
+    object-fit: cover;
+    top: 0px;
+    bottom: 0px;
+    left: 0;
+    right: 0;
+    margin: auto;
+    width: auto;
+    height: auto;
+    z-index: 1;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 0px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 12px;
+}
+
+
+.boton {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 700;
+    text-align: center;
+    background: #0A2540;
+    padding: 8px 24px;
+    border-radius: 6px;
+    line-height: 20px;
+    width: fit-content;
+    text-decoration: none;
+    color: #ffffff;
+    display: flex;
+    flex-direction: row
+}
+
+.boton-principal,
+.boton-secundario {
+    padding: 17px 32px;
+}
+
+.boton-principal {
+    background-image: linear-gradient(90deg, #0A2540 0%, #0A2540 100%);
+}
+
+.boton-secundario {
+    border: 1px solid rgba(196, 198, 206, 0.2);
+}
+
+.botones-banner {
+    gap: 16px;
+}
+
+.textos-blancos {
+    color: #ffffff
+}
+
+.contenedor-centrado {
+    max-width: 1280px;
+    margin: auto;
+}
+
+.contenido-solucion {
+    gap: 64px;
+}
+
+.grupo-solucion {
+    gap: 32px;
+    flex-basis: calc(60% - 32px) !important;
+}
+
+.textos-solucion {
+    flex-basis: calc(60% - 32px) !important;
+}
+
+.grupo-solucion>div {
+    flex-basis: calc(50% - 16px) !important;
+}
+
+/*otra forma de crear los grid*/
+.cajas-blancas {
+    gap: 48px;
+}
+
+.cajas-blancas>div {
+    background-color: white;
+    padding: 48px;
+    flex-basis: calc((100% - 2 * 48px) / 3) !important;
+}
+
+.cajas-blancas>div.cajas-video {
+    position: relative;
+    background-color: #0a2540;
+    /*background-image: url(../images/servidores.png);*/
+    text-decoration: none;
+    letter-spacing: 1.2px;
+}
+
+.cajas-video img.fondo {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+
+    object-fit: cover;
+    min-width: 100%;
+    min-height: 100%;
+    z-index: 0;
+}
+
+.cajas-video>div {
+    position: relative;
+    z-index: 1;
+}
+
+
+/*responsive*/
+@media (min-width: 768px) {
+    h1 {
+        font-size: 72px;
+    }
+
+    h2 {
+        font-size: 36px;
+    }
+
+    #footer div.contenedor-grid {
+        grid-template-columns: repeat(2, 1fr [col-start]);
+        grid-template-rows: 1fr 1fr;
+    }
+
+    .contenedor-flex {
+        flex-direction: row;
+    }
+
+}
+
+@media screen and (min-width: 480px) {
+    body {
+        background-color: white;
+    }
+}
+
+@media (min-width: 1024px) {
+    header nav ul {
+        display: flex;
+        list-style-type: none;
+        padding: 0;
+        gap: 20px;
+        flex-wrap: wrap;
+    }
+
+    #footer div.contenedor-grid {
+        grid-template-columns: repeat(3, 1fr [col-start]);
+        grid-template-rows: 1fr;
+    }
+
+    .ocultar-mobil {
+        display: initial !important;
+    }
+}
+
+@media (min-width: 1440px) {
+    input[type=email] {
+        width: 241px;
+    }
+}

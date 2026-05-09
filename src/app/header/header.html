@@ -1,0 +1,43 @@
+<header id="inicio">
+ <nav class="contenedor-flex posicion-fija">
+    <a role="button" [routerLink]="['/']" fragment="inicio">
+        <img class="img-responsive logotipo-header" src="assets/images/logotipo-footer@2x.png" alt="logo">
+    </a>
+
+    <ul>
+        <li routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">
+            <a role="button" [routerLink]="['/']">Inicio</a>
+        </li>
+        <li routerLinkActive="active">
+            <a role="button" routerLink="/" fragment="soluciones">Soluciones</a>
+        </li>
+        <li routerLinkActive="active">
+            <a role="button" [routerLink]="['/']" fragment="excelencia">Excelencia</a>
+        </li>
+        <li routerLinkActive="active">
+            <a role="button" [routerLink]="['/']" fragment="footer">Contacto</a>
+        </li>
+    </ul>
+</nav>
+
+    <!--banner-->
+
+    <div role="banner" class="contenedor-flex banner">
+        <div class="textos-blancos">
+            <p>Pulso arquitectonico</p>
+            <h1>Diseñando el futuro</h1>
+            <p>Azure Logic ofrece arquitecturas na nube de alto
+                rendemento deseñadas para o pulso da empresa
+                moderna. A enxeñaría de precisión únese </p>
+            <div>
+                <button class="boton boton-principal textos-blancos" role="button" [routerLink]="['/']" fragment="footer">Comenzar Ahora</button>
+                <button class="boton boton-secundario textos-blancos" role="button">Ver Arquitectura</button>
+            </div>
+        </div>
+        <div>
+            <img class="img-responsive key-visual" src="assets/images/globo-terraqueo.png" alt="globo" width="693"
+                height="752">
+        </div>
+    </div>
+
+</header>

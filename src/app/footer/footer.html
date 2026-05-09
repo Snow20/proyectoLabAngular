@@ -1,0 +1,45 @@
+<footer id="footer">
+  <div class="contenedor-grid">
+    <div>
+      <img src="assets/images/logotipo-footer@2x.png" alt="icon-footer" width="165" height="28" />
+      <p>Deseñando o Pulso Arquitectónico para a próxima xeración de xigantes dixitais</p>
+    </div>
+
+    <div>
+      <h3>navegacion</h3>
+      <nav>
+        <ul>
+          <li routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">
+            <a role="button" [routerLink]="['/']">Inicio</a>
+          </li>
+          <li routerLinkActive="active">
+            <a role="button" routerLink="/" fragment="soluciones">Soluciones</a>
+          </li>
+          <li routerLinkActive="active">
+            <a role="button" [routerLink]="['/']" fragment="excelencia">Excelencia</a>
+          </li>
+          <li routerLinkActive="active">
+            <a role="button" [routerLink]="['/']" fragment="footer">Contacto</a>
+          </li>
+        </ul>
+      </nav>
+      <h3>Legal</h3>
+      <ul>
+        <li>Politica de privacidad</li>
+        <li>Mapa de sitio</li>
+        <li>Contacto</li>
+      </ul>
+    </div>
+
+    <div>
+      <h3>Mantengase al dia</h3>
+      <form class="formulario-footer">
+        <input type="email" placeholder="direccion de correo" />
+        <button type="submit" class="boton boton-principal textos-blancos" role="button">
+          Unirse
+        </button>
+      </form>
+      <p><small>© 2024 Azure logic. Diseñando a pulso arquitectonico</small></p>
+    </div>
+  </div>
+</footer>
